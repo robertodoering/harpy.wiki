@@ -3,7 +3,7 @@
 
 2. Go to the [Twitter Developer Portal](https://developer.twitter.com/en/portal/projects-and-apps) and create a new 'Standalone App'.
 
-   - Make sure to copy your `API Key` and `API Secret Key`.
+   - Take a note of your `API Key` and `API Secret Key`.
 
 3. Go into the settings of your new Twitter App.
 
