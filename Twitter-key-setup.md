@@ -3,6 +3,8 @@
 
 <img width="750" src="https://user-images.githubusercontent.com/20045287/175005951-336aaf1a-1281-4902-a031-96462a0da2a4.png" />
 
+---
+
 1. Get your [Twitter API](https://developer.twitter.com/en/docs) key
 [here](https://developer.twitter.com/en/apply-for-access).
 
