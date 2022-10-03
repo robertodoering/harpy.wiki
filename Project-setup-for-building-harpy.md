@@ -1,3 +1,5 @@
+Whether you want to contribute to harpy or just build it for personal use, you can use these instructions to get the project running.
+
 #### Prerequisites
 - [Install flutter](https://docs.flutter.dev/get-started/install) and follow the android setup instructions
   - harpy uses the latest flutter stable for development.
