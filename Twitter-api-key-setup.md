@@ -49,7 +49,7 @@
 
 You are now all set up!
 
-Enter the `API Key` and `API Key Secret` into the `key` and `secret` fields in the custom api setup page in harpy to use your own API access in harpy.
+You can now build harpy with your own api key and secret or enter the `API Key` and `API Key Secret` into the `key` and `secret` fields in the custom api setup page in harpy to use your own API access in the public harpy build.
 
    
 
