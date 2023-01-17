@@ -1,6 +1,5 @@
-- **! You need access to v1.1 api endpoints.**
-- **! This requires elevated access or the ability to create 'Standalone' apps**.
-  - Note: creating a 'Standalone' app is not encouraged since it'll no longer work once harpy requests v2 api endpoints.
+- **! You need access to both v2 and v1.1 api endpoints**
+- **! This requires elevated access**
 
 <img width="750" src="https://user-images.githubusercontent.com/20045287/191510939-c943e80c-e784-4736-9b84-459b79a592d2.png" />
 
